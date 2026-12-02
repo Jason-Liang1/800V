@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T11:13:00+00:00",
+  "generatedAt": "2026-12-02T17:51:32+00:00",
   "source": "Yahoo Finance public market data via yfinance; latest completed daily close",
   "sourceType": "scheduled",
   "prices": {
@@ -1029,18 +1029,14 @@
     },
     "VRT": {
       "symbol": "VRT",
-      "close": 187.740005,
-      "previousClose": 178.710007,
-      "change": 9.029999,
-      "changePct": 5.052878,
+      "close": 202.649994,
+      "previousClose": 187.740005,
+      "change": 14.909988,
+      "changePct": 7.941828,
       "currency": "USD",
-      "priceDate": "2026-11-30",
+      "priceDate": "2026-12-01",
       "market": "NYSE",
       "history": [
-        {
-          "date": "2026-11-02",
-          "close": 224.240005
-        },
         {
           "date": "2026-11-03",
           "close": 235.970001
@@ -1116,24 +1112,24 @@
         {
           "date": "2026-11-30",
           "close": 187.740005
+        },
+        {
+          "date": "2026-12-01",
+          "close": 202.649994
         }
       ],
       "status": "ok"
     },
     "ETN": {
       "symbol": "ETN",
-      "close": 330.459991,
-      "previousClose": 325.920013,
-      "change": 4.539978,
-      "changePct": 1.392973,
+      "close": 351.359985,
+      "previousClose": 330.459991,
+      "change": 20.899994,
+      "changePct": 6.324516,
       "currency": "USD",
-      "priceDate": "2026-11-30",
+      "priceDate": "2026-12-01",
       "market": "NYSE",
       "history": [
-        {
-          "date": "2026-11-02",
-          "close": 366.070007
-        },
         {
           "date": "2026-11-03",
           "close": 391.700012
@@ -1209,24 +1205,24 @@
         {
           "date": "2026-11-30",
           "close": 330.459991
+        },
+        {
+          "date": "2026-12-01",
+          "close": 351.359985
         }
       ],
       "status": "ok"
     },
     "FLEX": {
       "symbol": "FLEX",
-      "close": 75.269997,
-      "previousClose": 69.769997,
-      "change": 5.5,
-      "changePct": 7.883045,
+      "close": 80.889999,
+      "previousClose": 75.269997,
+      "change": 5.620003,
+      "changePct": 7.466458,
       "currency": "USD",
-      "priceDate": "2026-11-30",
+      "priceDate": "2026-12-01",
       "market": "NASDAQ",
       "history": [
-        {
-          "date": "2026-11-02",
-          "close": 84.199997
-        },
         {
           "date": "2026-11-03",
           "close": 88.099998
@@ -1302,24 +1298,24 @@
         {
           "date": "2026-11-30",
           "close": 75.269997
+        },
+        {
+          "date": "2026-12-01",
+          "close": 80.889999
         }
       ],
       "status": "ok"
     },
     "TXN": {
       "symbol": "TXN",
-      "close": 284.440002,
-      "previousClose": 281.850006,
-      "change": 2.589996,
-      "changePct": 0.918927,
+      "close": 295.0,
+      "previousClose": 284.440002,
+      "change": 10.559998,
+      "changePct": 3.712557,
       "currency": "USD",
-      "priceDate": "2026-11-30",
+      "priceDate": "2026-12-01",
       "market": "NASDAQ",
       "history": [
-        {
-          "date": "2026-11-02",
-          "close": 302.019989
-        },
         {
           "date": "2026-11-03",
           "close": 312.48999
@@ -1395,24 +1391,24 @@
         {
           "date": "2026-11-30",
           "close": 284.440002
+        },
+        {
+          "date": "2026-12-01",
+          "close": 295.0
         }
       ],
       "status": "ok"
     },
     "ON": {
       "symbol": "ON",
-      "close": 68.290001,
-      "previousClose": 66.239998,
-      "change": 2.050003,
-      "changePct": 3.094811,
+      "close": 72.419998,
+      "previousClose": 68.290001,
+      "change": 4.129997,
+      "changePct": 6.047733,
       "currency": "USD",
-      "priceDate": "2026-11-30",
+      "priceDate": "2026-12-01",
       "market": "NASDAQ",
       "history": [
-        {
-          "date": "2026-11-02",
-          "close": 70.110001
-        },
         {
           "date": "2026-11-03",
           "close": 72.599998
@@ -1488,24 +1484,24 @@
         {
           "date": "2026-11-30",
           "close": 68.290001
+        },
+        {
+          "date": "2026-12-01",
+          "close": 72.419998
         }
       ],
       "status": "ok"
     },
     "ABB": {
       "symbol": "ABBNY",
-      "close": 80.190002,
-      "previousClose": 79.019997,
-      "change": 1.170006,
-      "changePct": 1.480645,
+      "close": 82.150002,
+      "previousClose": 80.190002,
+      "change": 1.959999,
+      "changePct": 2.444194,
       "currency": "USD",
-      "priceDate": "2026-11-30",
+      "priceDate": "2026-12-01",
       "market": "OTC",
       "history": [
-        {
-          "date": "2026-11-02",
-          "close": 85.589996
-        },
         {
           "date": "2026-11-03",
           "close": 88.050003
@@ -1581,24 +1577,24 @@
         {
           "date": "2026-11-30",
           "close": 80.190002
+        },
+        {
+          "date": "2026-12-01",
+          "close": 82.150002
         }
       ],
       "status": "ok"
     },
     "GEV": {
       "symbol": "GEV",
-      "close": 776.26001,
-      "previousClose": 735.309998,
-      "change": 40.950012,
-      "changePct": 5.569081,
+      "close": 802.719971,
+      "previousClose": 776.26001,
+      "change": 26.459961,
+      "changePct": 3.408647,
       "currency": "USD",
-      "priceDate": "2026-11-30",
+      "priceDate": "2026-12-01",
       "market": "NYSE",
       "history": [
-        {
-          "date": "2026-11-02",
-          "close": 862.25
-        },
         {
           "date": "2026-11-03",
           "close": 918.200012
@@ -1674,24 +1670,24 @@
         {
           "date": "2026-11-30",
           "close": 776.26001
+        },
+        {
+          "date": "2026-12-01",
+          "close": 802.719971
         }
       ],
       "status": "ok"
     },
     "AOSL": {
       "symbol": "AOSL",
-      "close": 26.91,
-      "previousClose": 24.959999,
-      "change": 1.950001,
-      "changePct": 7.812503,
+      "close": 29.09,
+      "previousClose": 26.91,
+      "change": 2.18,
+      "changePct": 8.101079,
       "currency": "USD",
-      "priceDate": "2026-11-30",
+      "priceDate": "2026-12-01",
       "market": "NASDAQ",
       "history": [
-        {
-          "date": "2026-11-02",
-          "close": 21.25
-        },
         {
           "date": "2026-11-03",
           "close": 22.139999
@@ -1767,24 +1763,24 @@
         {
           "date": "2026-11-30",
           "close": 26.91
+        },
+        {
+          "date": "2026-12-01",
+          "close": 29.09
         }
       ],
       "status": "ok"
     },
     "POWI": {
       "symbol": "POWI",
-      "close": 43.470001,
-      "previousClose": 43.23,
-      "change": 0.240002,
-      "changePct": 0.555174,
+      "close": 46.049999,
+      "previousClose": 43.470001,
+      "change": 2.579998,
+      "changePct": 5.935123,
       "currency": "USD",
-      "priceDate": "2026-11-30",
+      "priceDate": "2026-12-01",
       "market": "NASDAQ",
       "history": [
-        {
-          "date": "2026-11-02",
-          "close": 44.849998
-        },
         {
           "date": "2026-11-03",
           "close": 46.990002
@@ -1860,24 +1856,24 @@
         {
           "date": "2026-11-30",
           "close": 43.470001
+        },
+        {
+          "date": "2026-12-01",
+          "close": 46.049999
         }
       ],
       "status": "ok"
     },
     "NVTS": {
       "symbol": "NVTS",
-      "close": 7.46,
-      "previousClose": 7.26,
-      "change": 0.2,
-      "changePct": 2.754818,
+      "close": 8.34,
+      "previousClose": 7.46,
+      "change": 0.88,
+      "changePct": 11.796248,
       "currency": "USD",
-      "priceDate": "2026-11-30",
+      "priceDate": "2026-12-01",
       "market": "NASDAQ",
       "history": [
-        {
-          "date": "2026-11-02",
-          "close": 7.93
-        },
         {
           "date": "2026-11-03",
           "close": 8.56
@@ -1953,24 +1949,24 @@
         {
           "date": "2026-11-30",
           "close": 7.46
+        },
+        {
+          "date": "2026-12-01",
+          "close": 8.34
         }
       ],
       "status": "ok"
     },
     "MPWR": {
       "symbol": "MPWR",
-      "close": 1315.849976,
-      "previousClose": 1265.02002,
-      "change": 50.829956,
-      "changePct": 4.018115,
+      "close": 1425.77002,
+      "previousClose": 1315.849976,
+      "change": 109.920044,
+      "changePct": 8.353539,
       "currency": "USD",
-      "priceDate": "2026-11-30",
+      "priceDate": "2026-12-01",
       "market": "NASDAQ",
       "history": [
-        {
-          "date": "2026-11-02",
-          "close": 1243.949951
-        },
         {
           "date": "2026-11-03",
           "close": 1328.300049
@@ -2046,24 +2042,24 @@
         {
           "date": "2026-11-30",
           "close": 1315.849976
+        },
+        {
+          "date": "2026-12-01",
+          "close": 1425.77002
         }
       ],
       "status": "ok"
     },
     "ADI": {
       "symbol": "ADI",
-      "close": 350.869995,
-      "previousClose": 346.0,
-      "change": 4.869995,
-      "changePct": 1.407513,
+      "close": 369.190002,
+      "previousClose": 350.869995,
+      "change": 18.320007,
+      "changePct": 5.221309,
       "currency": "USD",
-      "priceDate": "2026-11-30",
+      "priceDate": "2026-12-01",
       "market": "NASDAQ",
       "history": [
-        {
-          "date": "2026-11-02",
-          "close": 412.850006
-        },
         {
           "date": "2026-11-03",
           "close": 419.790009
@@ -2139,6 +2135,10 @@
         {
           "date": "2026-11-30",
           "close": 350.869995
+        },
+        {
+          "date": "2026-12-01",
+          "close": 369.190002
         }
       ],
       "status": "ok"
