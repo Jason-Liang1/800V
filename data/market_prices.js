@@ -1,6 +1,6 @@
 window.MARKET_PRICES = {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T02:46:14+00:00",
+  "generatedAt": "2026-12-26T02:38:54+00:00",
   "source": "Yahoo Finance public market data via yfinance; latest completed daily close",
   "sourceType": "scheduled",
   "prices": {
@@ -1494,10 +1494,10 @@ window.MARKET_PRICES = {
     },
     "ABB": {
       "symbol": "ABBNY",
-      "close": 81.790001,
+      "close": 81.699997,
       "previousClose": 81.379997,
-      "change": 0.410004,
-      "changePct": 0.503814,
+      "change": 0.32,
+      "changePct": 0.393217,
       "currency": "USD",
       "priceDate": "2026-12-24",
       "market": "OTC",
@@ -1580,7 +1580,7 @@ window.MARKET_PRICES = {
         },
         {
           "date": "2026-12-24",
-          "close": 81.790001
+          "close": 81.699997
         }
       ],
       "status": "ok"
